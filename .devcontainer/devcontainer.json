@@ -1,0 +1,6 @@
+{
+    "name": "Main Development Container",
+    "build": {
+        "dockerfile": "../Dockerfile"
+    }
+}
